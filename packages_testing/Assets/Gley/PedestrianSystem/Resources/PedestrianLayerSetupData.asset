@@ -12,19 +12,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 349c2a327304e7e44b7d699cfcfd22a0, type: 3}
   m_Name: PedestrianLayerSetupData
   m_EditorClassIdentifier: 
-  Edited: 1
+  Edited: 0
   GroundLayers:
     serializedVersion: 2
-    m_Bits: 8192
+    m_Bits: 256
   PedestrianLayers:
     serializedVersion: 2
-    m_Bits: 2048
+    m_Bits: 512
   BuildingsLayers:
     serializedVersion: 2
-    m_Bits: 512
+    m_Bits: 1024
   ObstaclesLayers:
     serializedVersion: 2
-    m_Bits: 1024
+    m_Bits: 2048
   PlayerLayers:
     serializedVersion: 2
-    m_Bits: 256
+    m_Bits: 4096

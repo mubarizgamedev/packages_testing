@@ -467,7 +467,6 @@ GameObject:
   m_Component:
   - component: {fileID: 5872313281479759157}
   - component: {fileID: 3312176951245060781}
-  - component: {fileID: 378115996605370315}
   m_Layer: 11
   m_Name: man2
   m_TagString: Untagged
@@ -595,18 +594,6 @@ SkinnedMeshRenderer:
     m_Center: {x: -0.00019669533, y: -0.14109182, z: -0.0026304424}
     m_Extent: {x: 1.0034008, y: 1.0003641, z: 0.26924577}
   m_DirtyAABB: 0
---- !u!114 &378115996605370315
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 969974421995070708}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5f169b5c4fd8eb6498fcf7c875df2abc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!1 &1078527822201858670
 GameObject:
   m_ObjectHideFlags: 0
@@ -1900,9 +1887,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1763490995270852070}
-  - component: {fileID: 2962653538426098241}
-  - component: {fileID: 7170318858003676660}
-  - component: {fileID: 3163133951527635382}
   m_Layer: 11
   m_Name: Pedestrian_01
   m_TagString: Untagged
@@ -1930,73 +1914,6 @@ Transform:
   - {fileID: 2935295191050081848}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!54 &2962653538426098241
-Rigidbody:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6713227732252954540}
-  serializedVersion: 4
-  m_Mass: 1
-  m_Drag: 10
-  m_AngularDrag: 10
-  m_CenterOfMass: {x: 0, y: 0, z: 0}
-  m_InertiaTensor: {x: 1, y: 1, z: 1}
-  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ImplicitCom: 1
-  m_ImplicitTensor: 1
-  m_UseGravity: 1
-  m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 80
-  m_CollisionDetection: 0
---- !u!95 &7170318858003676660
-Animator:
-  serializedVersion: 5
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6713227732252954540}
-  m_Enabled: 1
-  m_Avatar: {fileID: 9000000, guid: 90be12c3350d20348943580ed2826a33, type: 3}
-  m_Controller: {fileID: 9100000, guid: befd63180804c2f4580d586f33ee64f9, type: 2}
-  m_CullingMode: 0
-  m_UpdateMode: 0
-  m_ApplyRootMotion: 1
-  m_LinearVelocityBlending: 0
-  m_StabilizeFeet: 0
-  m_WarningMessage: 
-  m_HasTransformHierarchy: 1
-  m_AllowConstantClipSamplingOptimization: 1
-  m_KeepAnimatorStateOnDisable: 0
-  m_WriteDefaultValuesOnDisable: 0
---- !u!114 &3163133951527635382
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6713227732252954540}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 58a5e387519b01e49b5326fff12e975c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  _visibilityScript: {fileID: 378115996605370315}
-  _ragDollPrefab: {fileID: 0}
-  _hasRagdoll: 0
-  _minWalkSpeed: 0.4
-  _maxWalkSpeed: 0.6
-  _type: 0
-  _triggerLength: 5
 --- !u!1 &6743031084414353910
 GameObject:
   m_ObjectHideFlags: 0
