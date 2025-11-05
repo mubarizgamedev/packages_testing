@@ -744,23 +744,23 @@ PlayerSettings:
   webGLMemoryGeometricGrowthCap: 96
   webGLPowerPreference: 2
   scriptingDefineSymbols:
-    Android: BCG_RCCP;RCCP_DEMO
-    EmbeddedLinux: BCG_RCCP;RCCP_DEMO
-    GameCoreScarlett: BCG_RCCP;RCCP_DEMO
-    GameCoreXboxOne: BCG_RCCP;RCCP_DEMO
-    LinuxHeadlessSimulation: BCG_RCCP;RCCP_DEMO
-    Nintendo Switch: BCG_RCCP;RCCP_DEMO
-    PS4: BCG_RCCP;RCCP_DEMO
-    PS5: BCG_RCCP;RCCP_DEMO
-    QNX: BCG_RCCP;RCCP_DEMO
-    Stadia: BCG_RCCP;RCCP_DEMO
-    Standalone: BCG_RCCP;RCCP_DEMO;GLEY_PEDESTRIAN_SYSTEM
-    VisionOS: BCG_RCCP;RCCP_DEMO
-    WebGL: BCG_RCCP;RCCP_DEMO
-    Windows Store Apps: BCG_RCCP;RCCP_DEMO
-    XboxOne: BCG_RCCP;RCCP_DEMO
-    iPhone: BCG_RCCP;RCCP_DEMO
-    tvOS: BCG_RCCP;RCCP_DEMO
+    Android: BCG_RCCP;RCCP_DEMO;BCG_RCC
+    EmbeddedLinux: BCG_RCCP;RCCP_DEMO;BCG_RCC
+    GameCoreScarlett: BCG_RCCP;RCCP_DEMO;BCG_RCC
+    GameCoreXboxOne: BCG_RCCP;RCCP_DEMO;BCG_RCC
+    LinuxHeadlessSimulation: BCG_RCCP;RCCP_DEMO;BCG_RCC
+    Nintendo Switch: BCG_RCCP;RCCP_DEMO;BCG_RCC
+    PS4: BCG_RCCP;RCCP_DEMO;BCG_RCC
+    PS5: BCG_RCCP;RCCP_DEMO;BCG_RCC
+    QNX: BCG_RCCP;RCCP_DEMO;BCG_RCC
+    Stadia: BCG_RCCP;RCCP_DEMO;BCG_RCC
+    Standalone: BCG_RCCP;RCCP_DEMO;GLEY_PEDESTRIAN_SYSTEM;BCG_RCC
+    VisionOS: BCG_RCCP;RCCP_DEMO;BCG_RCC
+    WebGL: BCG_RCCP;RCCP_DEMO;BCG_RCC
+    Windows Store Apps: BCG_RCCP;RCCP_DEMO;BCG_RCC
+    XboxOne: BCG_RCCP;RCCP_DEMO;BCG_RCC
+    iPhone: BCG_RCCP;RCCP_DEMO;BCG_RCC
+    tvOS: BCG_RCCP;RCCP_DEMO;BCG_RCC
   additionalCompilerArguments: {}
   platformArchitecture: {}
   scriptingBackend: {}
