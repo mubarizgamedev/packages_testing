@@ -14,7 +14,7 @@ OcclusionCullingSettings:
 RenderSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 9
-  m_Fog: 1
+  m_Fog: 0
   m_FogColor: {r: 0.5486828, g: 0.7364164, b: 0.8490566, a: 1}
   m_FogMode: 1
   m_FogDensity: 0.01
@@ -2354,6 +2354,62 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 5740742270118751506, guid: bf37affee52912c4aa0ba443e0dfd292, type: 3}
   m_PrefabInstance: {fileID: 94364745}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &94402365
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 94402367}
+  - component: {fileID: 94402366}
+  m_Layer: 0
+  m_Name: PedestrianSystem
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &94402366
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 94402365}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4972076fa629ac3428cf584f7828d49d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _player: {fileID: 652339682}
+  _nrOfPedestrians: 1
+  _pedestrianPool: {fileID: 11400000, guid: 576affcbd1777104e83f66c8d65fe9b4, type: 2}
+  _minDistanceToAdd: -1
+  _distanceToRemove: -1
+  _initialActivePedestrians: -1
+  _useWaypointPriority: 0
+  _defaultPathLength: 2
+  _disableWaypointsArea:
+    Center: {x: 0, y: 0, z: 0}
+    Radius: 0
+    SqrRadius: 0
+--- !u!4 &94402367
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 94402365}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -173.38692, y: 1.5776029, z: -20.610214}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &97273640
 GameObject:
   m_ObjectHideFlags: 0
@@ -3071,6 +3127,70 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 6326786354579925187, guid: c289fba702c62b04aa82b6b0ea55601b, type: 3}
   m_PrefabInstance: {fileID: 116482396}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &118362665
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 118362667}
+  - component: {fileID: 118362666}
+  m_Layer: 0
+  m_Name: Path_3-Lane_0-Waypoint_5
+  m_TagString: EditorOnly
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &118362666
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 118362665}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6771698a9b3016744bf1bd7e6cb0127a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  neighbors:
+  - {fileID: 688337346}
+  prev:
+  - {fileID: 2003863176}
+  draw: 1
+  inView: 0
+  position: {x: -173.07729, y: 0.6400801, z: -30.636234}
+  priorityLocked: 0
+  priority: 1
+  triggerEvent: 0
+  eventData: 
+  distance: 
+  penaltyLocked: 0
+  penalty: 0
+  _allowedPedestrians: 00000000
+  _left: {x: -0.9999083, y: 0, z: -0.013540929}
+  _laneWidth: 2
+  _pedestrianLocked: 0
+  _inIntersection: 0
+  _crossing: 0
+--- !u!4 &118362667
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 118362665}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.10108948, y: -0.00000017881393, z: -11.455887}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2068171461}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &123134734
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4106,6 +4226,38 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 7795484606475842985, guid: 36b757a6a7785b946a166940170acd70, type: 3}
   m_PrefabInstance: {fileID: 140759725}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &141705109
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 141705110}
+  m_Layer: 0
+  m_Name: Lanes
+  m_TagString: EditorOnly
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &141705110
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 141705109}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2068171461}
+  m_Father: {fileID: 2132474857}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &141770016
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -5078,6 +5230,70 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 183370090}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1 &188728414
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 188728416}
+  - component: {fileID: 188728415}
+  m_Layer: 0
+  m_Name: Path_2-Lane_0-Waypoint_4
+  m_TagString: EditorOnly
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &188728415
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 188728414}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6771698a9b3016744bf1bd7e6cb0127a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  neighbors:
+  - {fileID: 2129538311}
+  prev:
+  - {fileID: 601013880}
+  draw: 1
+  inView: 0
+  position: {x: -173.43091, y: 0.6400805, z: -0.5182829}
+  priorityLocked: 0
+  priority: 1
+  triggerEvent: 0
+  eventData: 
+  distance: 
+  penaltyLocked: 0
+  penalty: 0
+  _allowedPedestrians: 00000000
+  _left: {x: -0.9999999, y: 0, z: -0.0005314627}
+  _laneWidth: 2
+  _pedestrianLocked: 0
+  _inIntersection: 0
+  _crossing: 0
+--- !u!4 &188728416
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 188728414}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.8878937, y: 0, z: -8.166102}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 625682613}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &190788117
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -5554,69 +5770,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 3178646019811556603, guid: 870a237658a046e45b444d4cb6945f07, type: 3}
   m_PrefabInstance: {fileID: 193418245}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &197182605
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 197182606}
-  - component: {fileID: 197182607}
-  m_Layer: 0
-  m_Name: Path_1-Lane_0-Waypoint_9
-  m_TagString: EditorOnly
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &197182606
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 197182605}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.040771484, y: 0, z: -20.171295}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1344966331}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &197182607
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 197182605}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6771698a9b3016744bf1bd7e6cb0127a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  neighbors: []
-  prev:
-  - {fileID: 1605075942}
-  draw: 1
-  inView: 0
-  position: {x: 173.37976, y: 0.64008015, z: 346.43658}
-  priorityLocked: 0
-  priority: 1
-  triggerEvent: 0
-  eventData: 
-  distance: 
-  penaltyLocked: 0
-  penalty: 0
-  _allowedPedestrians: 
-  _left: {x: -0.999998, y: 0, z: 0.0020150838}
-  _laneWidth: 4
-  _pedestrianLocked: 0
-  _inIntersection: 0
-  _crossing: 0
 --- !u!1001 &211835231
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -9593,6 +9746,72 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 356782917}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1 &357239256
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 357239257}
+  - component: {fileID: 357239258}
+  m_Layer: 0
+  m_Name: Path_1
+  m_TagString: EditorOnly
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &357239257
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 357239256}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 163.46136, y: 0.50292015, z: 331.63364}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 825944763}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &357239258
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 357239256}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ee965ee8eaf2d543918963082c9c073, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  path:
+    points:
+    - {x: 163.46136, y: 0.50292015, z: 331.63364}
+    - {x: 157.14421, y: 0.37646008, z: 283.64355}
+    - {x: 157.14421, y: 0.37646008, z: 283.64355}
+    - {x: 150.82706, y: 0.25, z: 235.65347}
+    isClosed: 0
+    autoSetControlPoints: 0
+  positionOffset: {x: 0, y: 0, z: 0}
+  rotationOffset: {x: 0, y: 0, z: 0}
+  laneWidth: 4
+  waypointDistance: 4
+  nrOfLanes: 1
+  selectedSegmentIndex: -1
+  draw: 1
+  isInsidePrefab: 0
+  inView: 0
+  startPosition: {x: 163.46136, y: 0.50292015, z: 331.63364}
+  endPosition: {x: 150.82706, y: 0.25, z: 235.65347}
+  skip: 0
+  justCreated: 0
+  _allowedPedestrians: 00
 --- !u!1001 &366857517
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -14454,70 +14673,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4111451877567928719, guid: 8e723daa838ae0443a2c5e9ba952bef9, type: 3}
   m_PrefabInstance: {fileID: 547054260}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &551607658
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 551607660}
-  - component: {fileID: 551607659}
-  m_Layer: 0
-  m_Name: Path_1-Lane_0-Waypoint_2
-  m_TagString: EditorOnly
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &551607659
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 551607658}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6771698a9b3016744bf1bd7e6cb0127a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  neighbors:
-  - {fileID: 1380106637}
-  prev:
-  - {fileID: 1472927907}
-  draw: 1
-  inView: 0
-  position: {x: 173.40782, y: 0.64008015, z: 360.35034}
-  priorityLocked: 0
-  priority: 1
-  triggerEvent: 0
-  eventData: 
-  distance: 
-  penaltyLocked: 0
-  penalty: 0
-  _allowedPedestrians: 
-  _left: {x: -0.9999979, y: 0, z: 0.0020172184}
-  _laneWidth: 4
-  _pedestrianLocked: 0
-  _inIntersection: 0
-  _crossing: 0
---- !u!4 &551607660
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 551607658}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.012710571, y: 0, z: -6.257538}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1344966331}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &553551738
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -14592,6 +14747,38 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 7979157743556907669, guid: d1fdc71a8f05fa648977b915beff0b30, type: 3}
   m_PrefabInstance: {fileID: 553551738}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &562278125
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 562278126}
+  m_Layer: 0
+  m_Name: Lanes
+  m_TagString: EditorOnly
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &562278126
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 562278125}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 625682613}
+  m_Father: {fileID: 713123810}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &569155973
 GameObject:
   m_ObjectHideFlags: 0
@@ -15326,6 +15513,70 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 7979157743556907669, guid: d1fdc71a8f05fa648977b915beff0b30, type: 3}
   m_PrefabInstance: {fileID: 597276137}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &601013879
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 601013881}
+  - component: {fileID: 601013880}
+  m_Layer: 0
+  m_Name: Path_2-Lane_0-Waypoint_2
+  m_TagString: EditorOnly
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &601013880
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 601013879}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6771698a9b3016744bf1bd7e6cb0127a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  neighbors:
+  - {fileID: 188728415}
+  prev:
+  - {fileID: 986034222}
+  draw: 1
+  inView: 0
+  position: {x: -173.49878, y: 0.6400805, z: 3.8930588}
+  priorityLocked: 0
+  priority: 1
+  triggerEvent: 0
+  eventData: 
+  distance: 
+  penaltyLocked: 0
+  penalty: 0
+  _allowedPedestrians: 00000000
+  _left: {x: -0.9987774, y: 0, z: 0.049433824}
+  _laneWidth: 2
+  _pedestrianLocked: 0
+  _inIntersection: 0
+  _crossing: 0
+--- !u!4 &601013881
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 601013879}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.9557648, y: 0, z: -3.7547607}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 625682613}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &611892103
 GameObject:
   m_ObjectHideFlags: 0
@@ -15631,6 +15882,45 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 3296364639742709318, guid: 84d7fc115f68fe447b337fb144df7309, type: 3}
   m_PrefabInstance: {fileID: 623740771}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &625682612
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 625682613}
+  m_Layer: 0
+  m_Name: Lane_0
+  m_TagString: EditorOnly
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &625682613
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 625682612}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 986034223}
+  - {fileID: 601013881}
+  - {fileID: 188728416}
+  - {fileID: 2129538312}
+  - {fileID: 1765649968}
+  - {fileID: 1605010554}
+  - {fileID: 709015273}
+  - {fileID: 1870877940}
+  m_Father: {fileID: 562278126}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &626093572
 GameObject:
   m_ObjectHideFlags: 0
@@ -17794,6 +18084,70 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 3178646019811556603, guid: 6facf5512395383499146fee03d850cb, type: 3}
   m_PrefabInstance: {fileID: 676857869}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &688337345
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 688337347}
+  - component: {fileID: 688337346}
+  m_Layer: 0
+  m_Name: Path_3-Lane_0-Waypoint_7
+  m_TagString: EditorOnly
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &688337346
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 688337345}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6771698a9b3016744bf1bd7e6cb0127a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  neighbors:
+  - {fileID: 893615263}
+  prev:
+  - {fileID: 118362666}
+  draw: 1
+  inView: 0
+  position: {x: -172.96878, y: 0.64008, z: -35.80148}
+  priorityLocked: 0
+  priority: 1
+  triggerEvent: 0
+  eventData: 
+  distance: 
+  penaltyLocked: 0
+  penalty: 0
+  _allowedPedestrians: 00000000
+  _left: {x: -0.99945205, y: 0, z: -0.033098906}
+  _laneWidth: 2
+  _pedestrianLocked: 0
+  _inIntersection: 0
+  _crossing: 0
+--- !u!4 &688337347
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 688337345}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.20959473, y: -0.00000029802322, z: -16.621132}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2068171461}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &688593139
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -18524,6 +18878,152 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 6207675171978611739, guid: 8291af0b10e376340bfb0a88c8763ad2, type: 3}
   m_PrefabInstance: {fileID: 708636894}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &709015271
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 709015273}
+  - component: {fileID: 709015272}
+  m_Layer: 0
+  m_Name: Path_2-Lane_0-Waypoint_16
+  m_TagString: EditorOnly
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &709015272
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 709015271}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6771698a9b3016744bf1bd7e6cb0127a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  neighbors:
+  - {fileID: 1870877941}
+  prev:
+  - {fileID: 1605010553}
+  draw: 1
+  inView: 1
+  position: {x: -173.22458, y: 0.6400803, z: -20.61827}
+  priorityLocked: 0
+  priority: 1
+  triggerEvent: 0
+  eventData: 
+  distance: 
+  penaltyLocked: 0
+  penalty: 0
+  _allowedPedestrians: 00000000
+  _left: {x: -0.9986083, y: 0, z: 0.05273963}
+  _laneWidth: 2
+  _pedestrianLocked: 0
+  _inIntersection: 0
+  _crossing: 0
+--- !u!4 &709015273
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 709015271}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.68156433, y: -0.00000023841858, z: -28.26609}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 625682613}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &713123809
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 713123810}
+  - component: {fileID: 713123811}
+  m_Layer: 0
+  m_Name: Path_2
+  m_TagString: EditorOnly
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &713123810
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 713123809}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -172.54301, y: 0.6400805, z: 7.6478195}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 562278126}
+  m_Father: {fileID: 825944763}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &713123811
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 713123809}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ee965ee8eaf2d543918963082c9c073, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  path:
+    points:
+    - {x: -172.95056, y: 0.6400805, z: 9.186839}
+    - {x: -172.0846, y: 0.6400805, z: 4.2642965}
+    - {x: -175.3959, y: 0.6400805, z: 2.8290615}
+    - {x: -173.13165, y: 0.6400805, z: -1.0884573}
+    - {x: -172.20212, y: 0.6400805, z: -2.696702}
+    - {x: -175.03102, y: 0.64008045, z: -4.429191}
+    - {x: -173.33853, y: 0.6400804, z: -5.711943}
+    - {x: -171.43129, y: 0.64008033, z: -7.157464}
+    - {x: -171.15807, y: 0.64008033, z: -9.010946}
+    - {x: -172.69179, y: 0.6400804, z: -9.818777}
+    - {x: -173.6402, y: 0.64008045, z: -10.318314}
+    - {x: -172.52275, y: 0.64008033, z: -11.192144}
+    - {x: -172.97499, y: 0.6400803, z: -12.629118}
+    - {x: -173.42723, y: 0.6400802, z: -14.066092}
+    - {x: -172.97397, y: 0.6400802, z: -15.082715}
+    - {x: -172.52069, y: 0.6400803, z: -16.099339}
+    - {x: -172.06741, y: 0.64008033, z: -17.115963}
+    - {x: -173.45276, y: 0.64008033, z: -18.111244}
+    - {x: -173.19823, y: 0.6400804, z: -21.872696}
+    isClosed: 0
+    autoSetControlPoints: 0
+  positionOffset: {x: 0, y: 0, z: 0}
+  rotationOffset: {x: 0, y: 0, z: 0}
+  laneWidth: 2
+  waypointDistance: 4
+  nrOfLanes: 1
+  selectedSegmentIndex: -1
+  draw: 1
+  isInsidePrefab: 0
+  inView: 1
+  startPosition: {x: -172.95056, y: 0.6400805, z: 9.186839}
+  endPosition: {x: -173.19823, y: 0.6400804, z: -21.872696}
+  skip: 0
+  justCreated: 0
+  _allowedPedestrians: 01
 --- !u!1001 &714055298
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -21634,7 +22134,9 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 848163750}
+  - {fileID: 357239257}
+  - {fileID: 713123810}
+  - {fileID: 2132474857}
   m_Father: {fileID: 903998842}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &825944764
@@ -22357,76 +22859,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 8887791246670032252, guid: d26f51d622e04c149a398bd9e98a222c, type: 3}
   m_PrefabInstance: {fileID: 847824790}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &848163749
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 848163750}
-  - component: {fileID: 848163751}
-  m_Layer: 0
-  m_Name: Path_1
-  m_TagString: EditorOnly
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &848163750
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 848163749}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 173.42053, y: 0.64008015, z: 366.60788}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 1988563545}
-  m_Father: {fileID: 825944763}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &848163751
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 848163749}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2ee965ee8eaf2d543918963082c9c073, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  path:
-    points:
-    - {x: 173.42053, y: 0.64008015, z: 366.60788}
-    - {x: 173.40018, y: 0.64008015, z: 356.5222}
-    - {x: 173.40018, y: 0.64008015, z: 356.5222}
-    - {x: 173.37984, y: 0.64008015, z: 346.4365}
-    - {x: 173.3595, y: 0.64008015, z: 336.3508}
-    - {x: 203.26817, y: 0.64008015, z: 344.43463}
-    - {x: 178.8903, y: 0.64008015, z: 366.63498}
-    isClosed: 0
-    autoSetControlPoints: 0
-  positionOffset: {x: 0, y: 0, z: 0}
-  rotationOffset: {x: 0, y: 0, z: 0}
-  laneWidth: 4
-  waypointDistance: 4
-  nrOfLanes: 1
-  selectedSegmentIndex: -1
-  draw: 1
-  isInsidePrefab: 0
-  inView: 0
-  startPosition: {x: 173.42053, y: 0.64008015, z: 366.60788}
-  endPosition: {x: 173.37984, y: 0.64008015, z: 346.4365}
-  skip: 0
-  justCreated: 0
-  _allowedPedestrians: 00
 --- !u!1001 &853333326
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -23788,6 +24220,69 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4111451877567928719, guid: 8e723daa838ae0443a2c5e9ba952bef9, type: 3}
   m_PrefabInstance: {fileID: 891828072}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &893615261
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 893615262}
+  - component: {fileID: 893615263}
+  m_Layer: 0
+  m_Name: Path_3-Lane_0-Waypoint_9
+  m_TagString: EditorOnly
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &893615262
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 893615261}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.29776, y: -0.00000017881393, z: -17.394535}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2068171461}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &893615263
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 893615261}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6771698a9b3016744bf1bd7e6cb0127a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  neighbors: []
+  prev:
+  - {fileID: 688337346}
+  draw: 1
+  inView: 0
+  position: {x: -172.88062, y: 0.6400801, z: -36.574883}
+  priorityLocked: 0
+  priority: 1
+  triggerEvent: 0
+  eventData: 
+  distance: 
+  penaltyLocked: 0
+  penalty: 0
+  _allowedPedestrians: 00000000
+  _left: {x: -0.993565, y: 0, z: -0.113262974}
+  _laneWidth: 2
+  _pedestrianLocked: 0
+  _inIntersection: 0
+  _crossing: 0
 --- !u!1001 &899565753
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -25381,8 +25876,8 @@ Camera:
     y: 0
     width: 1
     height: 1
-  near clip plane: 0.3
-  far clip plane: 500
+  near clip plane: 0.01
+  far clip plane: 1500
   field of view: 50
   orthographic: 0
   orthographic size: 5
@@ -25409,13 +25904,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 963194225}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: 0.36834916, z: -0, w: -0.92968756}
-  m_LocalPosition: {x: -143.6, y: 15, z: -5.2}
+  m_LocalRotation: {x: -0.713422, y: 0.016078172, z: 0.027935741, w: -0.699993}
+  m_LocalPosition: {x: -143.6, y: 206, z: -5.2}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 316.772, z: 0}
+  m_LocalEulerAnglesHint: {x: 86.271, y: 253.513, z: -107.448}
 --- !u!114 &963194229
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -26444,6 +26939,69 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 5740742270118751506, guid: bf37affee52912c4aa0ba443e0dfd292, type: 3}
   m_PrefabInstance: {fileID: 979615230}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &986034221
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 986034223}
+  - component: {fileID: 986034222}
+  m_Layer: 0
+  m_Name: Path_2-Lane_0-Waypoint_0
+  m_TagString: EditorOnly
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &986034222
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 986034221}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6771698a9b3016744bf1bd7e6cb0127a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  neighbors:
+  - {fileID: 601013880}
+  prev: []
+  draw: 1
+  inView: 0
+  position: {x: -172.95056, y: 0.6400805, z: 9.186801}
+  priorityLocked: 0
+  priority: 1
+  triggerEvent: 0
+  eventData: 
+  distance: 
+  penaltyLocked: 0
+  penalty: 0
+  _allowedPedestrians: 00000000
+  _left: {x: -0.99468046, y: 0, z: 0.1030087}
+  _laneWidth: 2
+  _pedestrianLocked: 0
+  _inIntersection: 0
+  _crossing: 0
+--- !u!4 &986034223
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 986034221}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.407547, y: 0, z: 1.5389814}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 625682613}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &987948352
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -30957,10 +31515,43 @@ MonoBehaviour:
         _hasWaypoints: 0
         _hasSpawnWaypoints: 0
       _pedestrianWaypointsData:
-        _waypoints: 
-        _spawnWaypoints: []
-        _hasWaypoints: 0
-        _hasSpawnWaypoints: 0
+        _waypoints: 00000000010000000400000005000000060000000700000008000000090000000a0000000b0000000c000000
+        _spawnWaypoints:
+        - _allowedAgents: 00000000
+          _waypointIndex: 0
+          _priority: 1
+        - _allowedAgents: 00000000
+          _waypointIndex: 1
+          _priority: 1
+        - _allowedAgents: 00000000
+          _waypointIndex: 4
+          _priority: 1
+        - _allowedAgents: 00000000
+          _waypointIndex: 5
+          _priority: 1
+        - _allowedAgents: 00000000
+          _waypointIndex: 6
+          _priority: 1
+        - _allowedAgents: 00000000
+          _waypointIndex: 7
+          _priority: 1
+        - _allowedAgents: 00000000
+          _waypointIndex: 8
+          _priority: 1
+        - _allowedAgents: 00000000
+          _waypointIndex: 9
+          _priority: 1
+        - _allowedAgents: 00000000
+          _waypointIndex: 10
+          _priority: 1
+        - _allowedAgents: 00000000
+          _waypointIndex: 11
+          _priority: 1
+        - _allowedAgents: 00000000
+          _waypointIndex: 12
+          _priority: 1
+        _hasWaypoints: 1
+        _hasSpawnWaypoints: 1
       _intersectionsInCell: 
       _inView: 0
     - _cellProperties:
@@ -31278,10 +31869,16 @@ MonoBehaviour:
         _hasWaypoints: 0
         _hasSpawnWaypoints: 0
       _pedestrianWaypointsData:
-        _waypoints: 
-        _spawnWaypoints: []
-        _hasWaypoints: 0
-        _hasSpawnWaypoints: 0
+        _waypoints: 0200000003000000
+        _spawnWaypoints:
+        - _allowedAgents: 00000000
+          _waypointIndex: 2
+          _priority: 1
+        - _allowedAgents: 00000000
+          _waypointIndex: 3
+          _priority: 1
+        _hasWaypoints: 1
+        _hasSpawnWaypoints: 1
       _intersectionsInCell: 
       _inView: 0
     - _cellProperties:
@@ -44269,42 +44866,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 2532056824012490733, guid: 12bc255a962c9ee4dbc2dec1cb4beada, type: 3}
   m_PrefabInstance: {fileID: 1344021235}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &1344966330
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1344966331}
-  m_Layer: 0
-  m_Name: Lane_0
-  m_TagString: EditorOnly
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1344966331
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1344966330}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 1472927908}
-  - {fileID: 551607660}
-  - {fileID: 1380106638}
-  - {fileID: 1605075943}
-  - {fileID: 197182606}
-  m_Father: {fileID: 1988563545}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1345337828
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -44738,70 +45299,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1370666703}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
---- !u!1 &1380106636
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1380106638}
-  - component: {fileID: 1380106637}
-  m_Layer: 0
-  m_Name: Path_1-Lane_0-Waypoint_4
-  m_TagString: EditorOnly
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &1380106637
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1380106636}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6771698a9b3016744bf1bd7e6cb0127a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  neighbors:
-  - {fileID: 1605075942}
-  prev:
-  - {fileID: 551607659}
-  draw: 1
-  inView: 0
-  position: {x: 173.39923, y: 0.64008015, z: 356.0861}
-  priorityLocked: 0
-  priority: 1
-  triggerEvent: 0
-  eventData: 
-  distance: 
-  penaltyLocked: 0
-  penalty: 0
-  _allowedPedestrians: 
-  _left: {x: -0.999998, y: 0, z: 0.0020177593}
-  _laneWidth: 4
-  _pedestrianLocked: 0
-  _inIntersection: 0
-  _crossing: 0
---- !u!4 &1380106638
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1380106636}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.02130127, y: 0, z: -10.52179}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1344966331}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1385929267
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -46652,69 +47149,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1472417883}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
---- !u!1 &1472927906
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1472927908}
-  - component: {fileID: 1472927907}
-  m_Layer: 0
-  m_Name: Path_1-Lane_0-Waypoint_0
-  m_TagString: EditorOnly
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &1472927907
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1472927906}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6771698a9b3016744bf1bd7e6cb0127a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  neighbors:
-  - {fileID: 551607659}
-  prev: []
-  draw: 1
-  inView: 0
-  position: {x: 173.42046, y: 0.64008015, z: 366.60797}
-  priorityLocked: 0
-  priority: 1
-  triggerEvent: 0
-  eventData: 
-  distance: 
-  penaltyLocked: 0
-  penalty: 0
-  _allowedPedestrians: 
-  _left: {x: -0.999998, y: 0, z: 0.0020190158}
-  _laneWidth: 4
-  _pedestrianLocked: 0
-  _inIntersection: 0
-  _crossing: 0
---- !u!4 &1472927908
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1472927906}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.000076293945, y: 0, z: 0.000091552734}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1344966331}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1473971943
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -49839,7 +50273,7 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4111451877567928719, guid: 8e723daa838ae0443a2c5e9ba952bef9, type: 3}
   m_PrefabInstance: {fileID: 1604725414}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &1605075941
+--- !u!1 &1605010552
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -49847,34 +50281,34 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 1605075943}
-  - component: {fileID: 1605075942}
+  - component: {fileID: 1605010554}
+  - component: {fileID: 1605010553}
   m_Layer: 0
-  m_Name: Path_1-Lane_0-Waypoint_6
+  m_Name: Path_2-Lane_0-Waypoint_13
   m_TagString: EditorOnly
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &1605075942
+--- !u!114 &1605010553
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1605075941}
+  m_GameObject: {fileID: 1605010552}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 6771698a9b3016744bf1bd7e6cb0127a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   neighbors:
-  - {fileID: 197182607}
+  - {fileID: 709015272}
   prev:
-  - {fileID: 1380106637}
+  - {fileID: 1765649967}
   draw: 1
-  inView: 0
-  position: {x: 173.39012, y: 0.64008015, z: 351.57816}
+  inView: 1
+  position: {x: -172.85194, y: 0.6400803, z: -15.315987}
   priorityLocked: 0
   priority: 1
   triggerEvent: 0
@@ -49882,26 +50316,26 @@ MonoBehaviour:
   distance: 
   penaltyLocked: 0
   penalty: 0
-  _allowedPedestrians: 
-  _left: {x: -0.999998, y: 0, z: 0.0020177383}
-  _laneWidth: 4
+  _allowedPedestrians: 00000000
+  _left: {x: -0.99878526, y: 0, z: 0.049275097}
+  _laneWidth: 2
   _pedestrianLocked: 0
   _inIntersection: 0
   _crossing: 0
---- !u!4 &1605075943
+--- !u!4 &1605010554
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1605075941}
+  m_GameObject: {fileID: 1605010552}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.030410767, y: 0, z: -15.029724}
+  m_LocalPosition: {x: -0.30892944, y: -0.00000023841858, z: -22.963806}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1344966331}
+  m_Father: {fileID: 625682613}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1605212988
 GameObject:
@@ -53916,6 +54350,69 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1736811413}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1 &1738979019
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1738979021}
+  - component: {fileID: 1738979020}
+  m_Layer: 0
+  m_Name: Path_3-Lane_0-Waypoint_0
+  m_TagString: EditorOnly
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1738979020
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1738979019}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6771698a9b3016744bf1bd7e6cb0127a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  neighbors:
+  - {fileID: 2003863176}
+  prev: []
+  draw: 1
+  inView: 1
+  position: {x: -173.17838, y: 0.6400803, z: -19.180391}
+  priorityLocked: 0
+  priority: 1
+  triggerEvent: 0
+  eventData: 
+  distance: 
+  penaltyLocked: 0
+  penalty: 0
+  _allowedPedestrians: 00000000
+  _left: {x: -0.99994516, y: 0, z: -0.0104709}
+  _laneWidth: 2
+  _pedestrianLocked: 0
+  _inIntersection: 0
+  _crossing: 0
+--- !u!4 &1738979021
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1738979019}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: -0.00004386902}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2068171461}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1740495830
 GameObject:
   m_ObjectHideFlags: 0
@@ -54628,6 +55125,70 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1759484942}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1 &1765649966
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1765649968}
+  - component: {fileID: 1765649967}
+  m_Layer: 0
+  m_Name: Path_2-Lane_0-Waypoint_10
+  m_TagString: EditorOnly
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1765649967
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1765649966}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6771698a9b3016744bf1bd7e6cb0127a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  neighbors:
+  - {fileID: 1605010553}
+  prev:
+  - {fileID: 2129538311}
+  draw: 1
+  inView: 0
+  position: {x: -172.69179, y: 0.6400804, z: -9.818821}
+  priorityLocked: 0
+  priority: 1
+  triggerEvent: 0
+  eventData: 
+  distance: 
+  penaltyLocked: 0
+  penalty: 0
+  _allowedPedestrians: 00000000
+  _left: {x: -0.9978336, y: 0, z: -0.06578803}
+  _laneWidth: 2
+  _pedestrianLocked: 0
+  _inIntersection: 0
+  _crossing: 0
+--- !u!4 &1765649968
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1765649966}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.1487732, y: -0.00000011920929, z: -17.46664}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 625682613}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1774574534
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -57146,6 +57707,69 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1863673292}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1 &1870877939
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1870877940}
+  - component: {fileID: 1870877941}
+  m_Layer: 0
+  m_Name: Path_2-Lane_0-Waypoint_18
+  m_TagString: EditorOnly
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1870877940
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1870877939}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.6552124, y: -0.00000023841858, z: -29.520565}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 625682613}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1870877941
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1870877939}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6771698a9b3016744bf1bd7e6cb0127a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  neighbors: []
+  prev:
+  - {fileID: 709015272}
+  draw: 1
+  inView: 1
+  position: {x: -173.19823, y: 0.6400803, z: -21.872746}
+  priorityLocked: 0
+  priority: 1
+  triggerEvent: 0
+  eventData: 
+  distance: 
+  penaltyLocked: 0
+  penalty: 0
+  _allowedPedestrians: 00000000
+  _left: {x: -0.99977946, y: 0, z: -0.021001713}
+  _laneWidth: 2
+  _pedestrianLocked: 0
+  _inIntersection: 0
+  _crossing: 0
 --- !u!1001 &1880661552
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -57234,31 +57858,31 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5451555663682435376, guid: 56726f7c6e5254348b86fcf28347696d, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -32.64
+      value: -158.4
       objectReference: {fileID: 0}
     - target: {fileID: 5451555663682435376, guid: 56726f7c6e5254348b86fcf28347696d, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.7
+      value: 0.852
       objectReference: {fileID: 0}
     - target: {fileID: 5451555663682435376, guid: 56726f7c6e5254348b86fcf28347696d, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 394.57
+      value: 1.4
       objectReference: {fileID: 0}
     - target: {fileID: 5451555663682435376, guid: 56726f7c6e5254348b86fcf28347696d, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.7071068
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5451555663682435376, guid: 56726f7c6e5254348b86fcf28347696d, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 5451555663682435376, guid: 56726f7c6e5254348b86fcf28347696d, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0.7071068
+      value: 0.0000004768371
       objectReference: {fileID: 0}
     - target: {fileID: 5451555663682435376, guid: 56726f7c6e5254348b86fcf28347696d, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 5451555663682435376, guid: 56726f7c6e5254348b86fcf28347696d, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -57266,7 +57890,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5451555663682435376, guid: 56726f7c6e5254348b86fcf28347696d, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
-      value: 90
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5451555663682435376, guid: 56726f7c6e5254348b86fcf28347696d, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
@@ -59138,38 +59762,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1987098596}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
---- !u!1 &1988563544
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1988563545}
-  m_Layer: 0
-  m_Name: Lanes
-  m_TagString: EditorOnly
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1988563545
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1988563544}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 1344966331}
-  m_Father: {fileID: 848163750}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1989790468
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -60093,6 +60685,70 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 7979157743556907669, guid: d1fdc71a8f05fa648977b915beff0b30, type: 3}
   m_PrefabInstance: {fileID: 1998775860}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &2003863175
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2003863177}
+  - component: {fileID: 2003863176}
+  m_Layer: 0
+  m_Name: Path_3-Lane_0-Waypoint_2
+  m_TagString: EditorOnly
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &2003863176
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2003863175}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6771698a9b3016744bf1bd7e6cb0127a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  neighbors:
+  - {fileID: 118362666}
+  prev:
+  - {fileID: 1738979020}
+  draw: 1
+  inView: 1
+  position: {x: -173.12555, y: 0.6400803, z: -24.225138}
+  priorityLocked: 0
+  priority: 1
+  triggerEvent: 0
+  eventData: 
+  distance: 
+  penaltyLocked: 0
+  penalty: 0
+  _allowedPedestrians: 00000000
+  _left: {x: -0.9999611, y: 0, z: -0.008823929}
+  _laneWidth: 2
+  _pedestrianLocked: 0
+  _inIntersection: 0
+  _crossing: 0
+--- !u!4 &2003863177
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2003863175}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.052825928, y: 0, z: -5.0447903}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2068171461}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &2007580475
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -61581,6 +62237,42 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2065207868}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1 &2068171460
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2068171461}
+  m_Layer: 0
+  m_Name: Lane_0
+  m_TagString: EditorOnly
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2068171461
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2068171460}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1738979021}
+  - {fileID: 2003863177}
+  - {fileID: 118362667}
+  - {fileID: 688337347}
+  - {fileID: 893615262}
+  m_Father: {fileID: 141705110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &2075341119
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -61713,7 +62405,176 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 06cb783d36b4988498b1577ae66bbeb6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _allPedestrianWaypoints: []
+  _allPedestrianWaypoints:
+  - _neighbors: 04000000
+    _prev: 0c000000
+    _position: {x: -173.49374, y: 0.6400804, z: -5.5815477}
+    _name: Path_2-Lane_0-Waypoint_7
+    _listIndex: 0
+    _temporaryDisabled: 0
+    _allowedPedestrians: 00000000
+    _leftDirection: {x: -0.9968571, y: 0, z: -0.07922096}
+    _eventData: 
+    _laneWidth: 2
+    _stop: 0
+    _crossing: 0
+    _triggerEvent: 0
+  - _neighbors: 06000000
+    _prev: 05000000
+    _position: {x: -173.07729, y: 0.6400801, z: -30.636234}
+    _name: Path_3-Lane_0-Waypoint_5
+    _listIndex: 1
+    _temporaryDisabled: 0
+    _allowedPedestrians: 00000000
+    _leftDirection: {x: -0.9999083, y: 0, z: -0.013540929}
+    _eventData: 
+    _laneWidth: 2
+    _stop: 0
+    _crossing: 0
+    _triggerEvent: 0
+  - _neighbors: 03000000
+    _prev: 
+    _position: {x: -172.95056, y: 0.6400805, z: 9.186801}
+    _name: Path_2-Lane_0-Waypoint_0
+    _listIndex: 2
+    _temporaryDisabled: 0
+    _allowedPedestrians: 00000000
+    _leftDirection: {x: -0.99468046, y: 0, z: 0.1030087}
+    _eventData: 
+    _laneWidth: 2
+    _stop: 0
+    _crossing: 0
+    _triggerEvent: 0
+  - _neighbors: 0c000000
+    _prev: 02000000
+    _position: {x: -173.49878, y: 0.6400805, z: 3.8930588}
+    _name: Path_2-Lane_0-Waypoint_2
+    _listIndex: 3
+    _temporaryDisabled: 0
+    _allowedPedestrians: 00000000
+    _leftDirection: {x: -0.9987774, y: 0, z: 0.049433824}
+    _eventData: 
+    _laneWidth: 2
+    _stop: 0
+    _crossing: 0
+    _triggerEvent: 0
+  - _neighbors: 08000000
+    _prev: 00000000
+    _position: {x: -172.69179, y: 0.6400804, z: -9.818821}
+    _name: Path_2-Lane_0-Waypoint_10
+    _listIndex: 4
+    _temporaryDisabled: 0
+    _allowedPedestrians: 00000000
+    _leftDirection: {x: -0.9978336, y: 0, z: -0.06578803}
+    _eventData: 
+    _laneWidth: 2
+    _stop: 0
+    _crossing: 0
+    _triggerEvent: 0
+  - _neighbors: 01000000
+    _prev: 0b000000
+    _position: {x: -173.12555, y: 0.6400803, z: -24.225138}
+    _name: Path_3-Lane_0-Waypoint_2
+    _listIndex: 5
+    _temporaryDisabled: 0
+    _allowedPedestrians: 00000000
+    _leftDirection: {x: -0.9999611, y: 0, z: -0.008823929}
+    _eventData: 
+    _laneWidth: 2
+    _stop: 0
+    _crossing: 0
+    _triggerEvent: 0
+  - _neighbors: 09000000
+    _prev: 01000000
+    _position: {x: -172.96878, y: 0.64008, z: -35.80148}
+    _name: Path_3-Lane_0-Waypoint_7
+    _listIndex: 6
+    _temporaryDisabled: 0
+    _allowedPedestrians: 00000000
+    _leftDirection: {x: -0.99945205, y: 0, z: -0.033098906}
+    _eventData: 
+    _laneWidth: 2
+    _stop: 0
+    _crossing: 0
+    _triggerEvent: 0
+  - _neighbors: 
+    _prev: 0a000000
+    _position: {x: -173.19823, y: 0.6400803, z: -21.872746}
+    _name: Path_2-Lane_0-Waypoint_18
+    _listIndex: 7
+    _temporaryDisabled: 0
+    _allowedPedestrians: 00000000
+    _leftDirection: {x: -0.99977946, y: 0, z: -0.021001713}
+    _eventData: 
+    _laneWidth: 2
+    _stop: 0
+    _crossing: 0
+    _triggerEvent: 0
+  - _neighbors: 0a000000
+    _prev: 04000000
+    _position: {x: -172.85194, y: 0.6400803, z: -15.315987}
+    _name: Path_2-Lane_0-Waypoint_13
+    _listIndex: 8
+    _temporaryDisabled: 0
+    _allowedPedestrians: 00000000
+    _leftDirection: {x: -0.99878526, y: 0, z: 0.049275097}
+    _eventData: 
+    _laneWidth: 2
+    _stop: 0
+    _crossing: 0
+    _triggerEvent: 0
+  - _neighbors: 
+    _prev: 06000000
+    _position: {x: -172.88062, y: 0.6400801, z: -36.574883}
+    _name: Path_3-Lane_0-Waypoint_9
+    _listIndex: 9
+    _temporaryDisabled: 0
+    _allowedPedestrians: 00000000
+    _leftDirection: {x: -0.993565, y: 0, z: -0.113262974}
+    _eventData: 
+    _laneWidth: 2
+    _stop: 0
+    _crossing: 0
+    _triggerEvent: 0
+  - _neighbors: 07000000
+    _prev: 08000000
+    _position: {x: -173.22458, y: 0.6400803, z: -20.61827}
+    _name: Path_2-Lane_0-Waypoint_16
+    _listIndex: 10
+    _temporaryDisabled: 0
+    _allowedPedestrians: 00000000
+    _leftDirection: {x: -0.9986083, y: 0, z: 0.05273963}
+    _eventData: 
+    _laneWidth: 2
+    _stop: 0
+    _crossing: 0
+    _triggerEvent: 0
+  - _neighbors: 05000000
+    _prev: 
+    _position: {x: -173.17838, y: 0.6400803, z: -19.180391}
+    _name: Path_3-Lane_0-Waypoint_0
+    _listIndex: 11
+    _temporaryDisabled: 0
+    _allowedPedestrians: 00000000
+    _leftDirection: {x: -0.99994516, y: 0, z: -0.0104709}
+    _eventData: 
+    _laneWidth: 2
+    _stop: 0
+    _crossing: 0
+    _triggerEvent: 0
+  - _neighbors: 00000000
+    _prev: 03000000
+    _position: {x: -173.43091, y: 0.6400805, z: -0.5182829}
+    _name: Path_2-Lane_0-Waypoint_4
+    _listIndex: 12
+    _temporaryDisabled: 0
+    _allowedPedestrians: 00000000
+    _leftDirection: {x: -0.9999999, y: 0, z: -0.0005314627}
+    _eventData: 
+    _laneWidth: 2
+    _stop: 0
+    _crossing: 0
+    _triggerEvent: 0
 --- !u!1001 &2076626909
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -63720,6 +64581,70 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 880168488765797611, guid: f1e18b32be6cdb645a1d59d4dc53a322, type: 3}
   m_PrefabInstance: {fileID: 2125048600}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &2129538310
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2129538312}
+  - component: {fileID: 2129538311}
+  m_Layer: 0
+  m_Name: Path_2-Lane_0-Waypoint_7
+  m_TagString: EditorOnly
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &2129538311
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2129538310}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6771698a9b3016744bf1bd7e6cb0127a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  neighbors:
+  - {fileID: 1765649967}
+  prev:
+  - {fileID: 188728415}
+  draw: 1
+  inView: 0
+  position: {x: -173.49374, y: 0.6400804, z: -5.5815477}
+  priorityLocked: 0
+  priority: 1
+  triggerEvent: 0
+  eventData: 
+  distance: 
+  penaltyLocked: 0
+  penalty: 0
+  _allowedPedestrians: 00000000
+  _left: {x: -0.9968571, y: 0, z: -0.07922096}
+  _laneWidth: 2
+  _pedestrianLocked: 0
+  _inIntersection: 0
+  _crossing: 0
+--- !u!4 &2129538312
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2129538310}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.95072937, y: -0.00000011920929, z: -13.229367}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 625682613}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &2130454540
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -63868,6 +64793,76 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 5740742270118751506, guid: bf37affee52912c4aa0ba443e0dfd292, type: 3}
   m_PrefabInstance: {fileID: 2130792200}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &2132474856
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2132474857}
+  - component: {fileID: 2132474858}
+  m_Layer: 0
+  m_Name: Path_3
+  m_TagString: EditorOnly
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2132474857
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2132474856}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -173.17838, y: 0.6400803, z: -19.180347}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 141705110}
+  m_Father: {fileID: 825944763}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2132474858
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2132474856}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ee965ee8eaf2d543918963082c9c073, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  path:
+    points:
+    - {x: -173.17838, y: 0.6400803, z: -19.180347}
+    - {x: -173.13596, y: 0.6400803, z: -23.23204}
+    - {x: -173.13596, y: 0.6400803, z: -23.23204}
+    - {x: -173.09352, y: 0.6400803, z: -27.283735}
+    - {x: -173.05109, y: 0.6400803, z: -31.33543}
+    - {x: -173.13513, y: 0.6400802, z: -35.01569}
+    - {x: -172.8806, y: 0.6400801, z: -36.574844}
+    isClosed: 0
+    autoSetControlPoints: 0
+  positionOffset: {x: 0, y: 0, z: 0}
+  rotationOffset: {x: 0, y: 0, z: 0}
+  laneWidth: 2
+  waypointDistance: 4
+  nrOfLanes: 1
+  selectedSegmentIndex: -1
+  draw: 1
+  isInsidePrefab: 0
+  inView: 1
+  startPosition: {x: -173.17838, y: 0.6400803, z: -19.180347}
+  endPosition: {x: -172.8806, y: 0.6400801, z: -36.574844}
+  skip: 0
+  justCreated: 0
+  _allowedPedestrians: 01
 --- !u!1001 &2136234163
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -65394,3 +66389,4 @@ SceneRoots:
   - {fileID: 1803782053}
   - {fileID: 1882848516}
   - {fileID: 1477789859}
+  - {fileID: 94402367}

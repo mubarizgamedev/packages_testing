@@ -14,13 +14,13 @@ TagManager:
   - UI
   - 
   - 
-  - Player
+  - Road
+  - Traffic
   - Buildings
   - Obstacle
+  - Player
   - Pedestrians
   - FootCollider
-  - Roads
-  - Ground
   - 
   - 
   - 
